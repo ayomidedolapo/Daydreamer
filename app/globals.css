@@ -1,5 +1,9 @@
 @import "tailwindcss";
 
+html {
+  scroll-behavior: smooth; /* Added for smooth scrolling */
+}
+
 :root {
   --background: #ffffff;
   --foreground: #171717;

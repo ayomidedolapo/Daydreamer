@@ -22,6 +22,6 @@
       "@/*": ["./*"]
     }
   },
-  "include": ["next-env.d.ts", "**/*.ts", "**/*.tsx", ".next/types/**/*.ts"],
+  "include": ["next-env.d.ts", "**/*.ts", "**/*.tsx", ".next/types/**/*.ts", "components/collections-section.jsx", "components/nominees-section.jsx", "components/academy-section.jsx", "components/PopUp10AnsLaRosee.jsx", "components/shuffle-section.jsx", "components/winners-section.jsx"],
   "exclude": ["node_modules"]
 }
